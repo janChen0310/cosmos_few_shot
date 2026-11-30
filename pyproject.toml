@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmos_few_shot"
+version = "1.0.0"
+description = "Code and results of the paper 'Cosmos as a Few-Shot Robot Learner'"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Zhuoyang Chen"},
+    {name = "Jiahang Cao"},
+    {name = "Hanzhong Guo"},
+    {name = "Qihao Zheng"},
+    {name = "Chunfeng Song"},
+    {name = "Ping Luo"},
+    {name = "Andrew F. Luo"},
+]
+dependencies = ["numpy"]
+
+# CPU extras only; the tables and the probes need just NumPy. Cosmos3-Nano and the simulators have their own GPU
+# environment (README.md).
+[project.optional-dependencies]
+paper = ["matplotlib==3.10.8"]                                          # the figures; 3.11 moves labels of Figs. 1 and 2
+umap = ["umap-learn==0.5.12", "scipy>=1.17", "matplotlib==3.10.8"]      # refit the UMAP of Fig. 3 and draw it
+
+[tool.setuptools.packages.find]
+include = ["cosmos_few_shot*"]

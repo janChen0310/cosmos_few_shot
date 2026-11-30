@@ -1,0 +1,15 @@
+# Exact versions for the CPU part: figures/*.py and scripts/probe.py (pip install -r requirements.txt).
+# Needs Python 3.11 to 3.14. The GPU stack of Cosmos3-Nano is installed separately (README.md, step 1).
+# Intel Macs have no numba wheel: use pip install -e ".[paper]" there (no refit of Fig. 3).
+#
+# matplotlib: the version Figs. 1 and 2 of the paper were drawn with; 3.11 places their labels differently.
+# Fig. 3 was drawn with 3.11.2; 3.10.8 draws the same points and moves the titles and the legend by less than a point.
+# umap-learn and below: the versions behind the stored Fig. 3 coordinates (results/umap_kitchen.npz). The refit was
+# verified bit-identical in two environments: these versions, and numpy 2.2.6 / scipy 1.18.1 / numba 0.67.0.
+matplotlib==3.10.8
+umap-learn==0.5.12
+pynndescent==0.6.0
+scikit-learn==1.9.1
+scipy==1.17.1
+numba==0.68.0
+numpy==2.4.6

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the paper."
+type: software
+title: "Cosmos as a Few-Shot Robot Learner"
+version: 1.0.0
+license: MIT
+repository-code: "<GITHUB_URL>"
+authors:
+  - family-names: Chen
+    given-names: Zhuoyang
+  - family-names: Cao
+    given-names: Jiahang
+  - family-names: Guo
+    given-names: Hanzhong
+  - family-names: Zheng
+    given-names: Qihao
+  - family-names: Song
+    given-names: Chunfeng
+  - family-names: Luo
+    given-names: Ping
+  - family-names: Luo
+    given-names: Andrew F.
+preferred-citation:
+  type: conference-paper
+  title: "Cosmos as a Few-Shot Robot Learner"
+  authors:
+    - family-names: Chen
+      given-names: Zhuoyang
+    - family-names: Cao
+      given-names: Jiahang
+    - family-names: Guo
+      given-names: Hanzhong
+    - family-names: Zheng
+      given-names: Qihao
+    - family-names: Song
+      given-names: Chunfeng
+    - family-names: Luo
+      given-names: Ping
+    - family-names: Luo
+      given-names: Andrew F.
+  collection-title: "CoRL 2026 Workshop: Do Robots Need World Models?"
+  year: 2026

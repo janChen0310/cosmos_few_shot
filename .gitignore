@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv
+.vscode/
+/figures/out
+/tests/
+/data
+build/
+dist/
+/outputs
+*.egg-info/
+external/*
+!external/fetch.sh

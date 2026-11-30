@@ -1,0 +1,22 @@
+# Added to cosmos-framework's own environment (README.md, step 1): the simulators, the encoders, and packages
+# that the framework's inference code imports although it lists them only in its optional "train" extra, if at all.  The
+# versions are those of the paper's runs.
+gymnasium==1.3.0
+gymnasium-robotics==1.4.2
+metaworld==3.1.1
+mujoco==3.3.0
+pettingzoo==1.27.0             # imported by gymnasium-robotics
+timm==1.0.29
+gdown==6.2.0                   # downloads the weights of R3M
+boto3==1.43.89
+botocore==1.43.89
+datasets==5.0.1
+dill==0.4.1
+iopath==0.1.10
+jinja2==3.1.6
+multi-storage-client==1.1.0
+pandas==3.0.5
+pyarrow==25.0.1
+qwen-vl-utils==0.0.14
+wandb==0.29.0
+pytest==9.0.2
