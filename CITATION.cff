@@ -4,7 +4,7 @@ type: software
 title: "Cosmos as a Few-Shot Robot Learner"
 version: 1.0.0
 license: MIT
-repository-code: "<GITHUB_URL>"
+repository-code: "https://github.com/janChen0310/cosmos_few_shot"
 authors:
   - family-names: Chen
     given-names: Zhuoyang
@@ -40,3 +40,4 @@ preferred-citation:
       given-names: Andrew F.
   collection-title: "CoRL 2026 Workshop: Do Robots Need World Models?"
   year: 2026
+  url: "https://arxiv.org/abs/2612.05803"

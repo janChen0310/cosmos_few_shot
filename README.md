@@ -1,7 +1,8 @@
 # Cosmos as a Few-Shot Robot Learner
 
-Code for the paper *Cosmos as a Few-Shot Robot Learner* (CoRL 2026 Workshop *Do Robots Need World Models?*,
-`<PAPER_URL>`). The data are on Hugging Face: `<HF_REPO>`.
+Code for the paper [*Cosmos as a Few-Shot Robot Learner*](https://arxiv.org/abs/2612.05803) (CoRL 2026 Workshop
+*Do Robots Need World Models?*). The data are on Hugging Face:
+[JanChen001/cosmos_few_shot](https://huggingface.co/datasets/JanChen001/cosmos_few_shot).
 
 ## 1. Install
 
@@ -9,7 +10,7 @@ Linux with an NVIDIA GPU (40 GB for the Cosmos methods; driver for CUDA 12.8) an
 the `PATH`:
 
 ```bash
-git clone <GITHUB_URL> && cd cosmos_few_shot
+git clone https://github.com/janChen0310/cosmos_few_shot.git && cd cosmos_few_shot
 bash external/fetch.sh                        # cosmos-framework, R3M and TIPS at the paper's commits
 cd external/cosmos-framework
 uv sync --frozen --python 3.13 --group cu128-train
@@ -24,7 +25,7 @@ The model weights are downloaded on first use, except TIPSv2's: the error messag
 ```python
 from huggingface_hub import snapshot_download
 
-snapshot_download("<HF_REPO>", repo_type="dataset", local_dir="data")
+snapshot_download("JanChen001/cosmos_few_shot", repo_type="dataset", local_dir="data")
 ```
 
 ```bash
@@ -95,6 +96,7 @@ The results of all the paper's experiments are in [`results/`](results/).
   author    = {Chen, Zhuoyang and Cao, Jiahang and Guo, Hanzhong and Zheng, Qihao and Song, Chunfeng and
                Luo, Ping and Luo, Andrew F.},
   booktitle = {CoRL 2026 Workshop: Do Robots Need World Models?},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2612.05803}
 }
 ```
